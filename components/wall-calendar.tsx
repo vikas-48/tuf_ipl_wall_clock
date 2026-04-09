@@ -406,8 +406,8 @@ export function WallCalendar() {
     }
 
     setRangeEnd(iso);
-  };
 
+  };
   const handleMonthShift = (offset: number) => {
     setVisibleMonth(
       new Date(visibleMonth.getFullYear(), visibleMonth.getMonth() + offset, 1)
