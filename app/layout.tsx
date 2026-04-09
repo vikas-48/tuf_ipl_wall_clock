@@ -1,11 +1,5 @@
 import type { Metadata } from "next";
-import { Lexend } from "next/font/google";
 import "./globals.css";
-
-const lexend = Lexend({
-  subsets: ["latin"],
-  variable: "--font-lexend"
-});
 
 export const metadata: Metadata = {
   title: "IPL Wall Calendar",
@@ -19,7 +13,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={lexend.variable}>{children}</body>
+      <body>{children}</body>
     </html>
   );
 }
